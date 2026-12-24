@@ -17,7 +17,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="NSwag.CodeGeneration.CSharp" Version="14.7.1" />
+    <PackageReference Include="NSwag.CodeGeneration.CSharp" Version="14.8.0" />
   </ItemGroup>
 
 </Project>
