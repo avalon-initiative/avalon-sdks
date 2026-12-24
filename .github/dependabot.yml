@@ -42,6 +42,12 @@ updates:
       - "developer-experience"
     commit-message:
       prefix: "[noissue] - "
+    ignore:
+      # openapi-typescript 7 requires TypeScript 5
+      - dependency-name: "typescript"
+        versions: ["6.x"]
+      - dependency-name: "typescript"
+        versions: ["7.x"]
     groups:
       npm-minor-patch:
         patterns: ["*"]
