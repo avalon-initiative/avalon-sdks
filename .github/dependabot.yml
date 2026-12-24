@@ -14,6 +14,9 @@ updates:
       # build.rs uses typify 0.8, which is tied to schemars 0.8
       - dependency-name: "schemars"
         update-types: ["version-update:semver-major"]
+      # 0.9 to 0.11 change the generated public types in the Rust SDK
+      - dependency-name: "typify"
+        versions: [">= 0.9, < 0.12"]
     groups:
       cargo-minor-patch:
         patterns: ["*"]
